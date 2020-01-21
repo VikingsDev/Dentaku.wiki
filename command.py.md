@@ -36,3 +36,15 @@ self.documentation = {
 
 }
 ```
+
+Implement self.documentation in your command by adding the function `define_documentation(self)`
+
+```
+    def define_documentation(self):
+        self.documentation = {
+            "parameters": "NUMBER",
+            "function": "Counts down recursively from NUMBER."
+        }
+```
+
+You must run the function define_documentation before retrieving the documentation object or else it will be empty.

@@ -21,3 +21,18 @@ The Dentaku user account. <br>
 ### self.author <br>
 The object of the person who sent this message. <br>
 <br>Type: [fbchat.User](https://fbchat.readthedocs.io/en/stable/api.html#fbchat.User)
+
+### self.documentation <br>
+The documentation object. Contains the property `"parameters"` and `"function"`. Parameter is to specify what the user should input into your command. Function is to specify what the command does.
+
+Example:
+```
+countdown.py
+
+self.documentation = {
+
+"parameters":"NUMBER",
+"function":"To countdown recursively, starting from NUMBER"
+
+}
+```

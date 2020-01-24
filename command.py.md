@@ -1,5 +1,5 @@
 ## command.py, The `Command` Class
-All commands must inherit `command.py` <br>
+All commands must inherit `command.py`. <br>
 Inheriting `command.py` gives you these variables:
 ### self.user_params <br>
 Parameters that the user passed in along with the command. <br>
@@ -23,7 +23,7 @@ The object of the person who sent this message. <br>
 <br>Type: [fbchat.User](https://fbchat.readthedocs.io/en/stable/api.html#fbchat.User)
 
 ### self.documentation <br>
-The documentation object. Contains the property `"parameters"` and `"function"`. Parameter is to specify what the user should input into your command. Function is to specify what the command does.
+The documentation object. Contains the properties `"parameters"` and `"function"`. The parameters are to specify what the user should input after calling the command. The function is to describe what the command does.
 
 Example:
 ```
@@ -31,20 +31,24 @@ countdown.py
 
 self.documentation = {
 
-"parameters":"NUMBER",
-"function":"To countdown recursively, starting from NUMBER"
+"parameters": "NUMBER",
+"function": "To countdown recursively, starting from NUMBER."
 
 }
 ```
 
-Implement self.documentation in your command by adding the function `define_documentation(self)`
+Implement self.documentation in your command by adding the function `define_documentation(self)` within the class of your command.
 
 ```
-    def define_documentation(self):
-        self.documentation = {
-            "parameters": "NUMBER",
-            "function": "Counts down recursively from NUMBER."
-        }
+def define_documentation(self):
+    self.documentation = {
+        "parameters": "NUMBER",
+        "function": "Counts down recursively from NUMBER."
+    }
 ```
 
 You must run the function define_documentation before retrieving the documentation object or else it will be empty.
+
+> Important: When you define the parameters of your command, please make them capitalized. If you have no parameters, simply use "None" as your parameter. When defining "function", be as concise as possible and reference all possible parameters. 
+
+> (If you are confused, take a peek at the other commands to see self.documentation conventions!)

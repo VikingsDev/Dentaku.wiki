@@ -33,7 +33,7 @@ self.documentation = {
 }
 ```
 
-Implement self.documentation in your action by adding the function `define_documentation(self)` within the class of your command.
+Implement self.documentation in your action by adding the function `define_documentation(self)` within the class of your action.
 
 ```
 def define_documentation(self):

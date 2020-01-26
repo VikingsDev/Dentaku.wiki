@@ -1,4 +1,4 @@
-# Dentaku
+# [Dentaku](https://github.com/VikingsDev/Dentaku/wiki)
 
 ### Getting Started
 
@@ -8,7 +8,8 @@
 
 ### API Documentation
 * [action.py](https://github.com/VikingsDev/Dentaku/wiki/action.py)<br>
-  * [command.py](https://github.com/VikingsDev/Dentaku/wiki/command.py)<br>
-  * [keyword.py](https://github.com/VikingsDev/Dentaku/wiki/keyword.py)<br>
+  * [command.py](https://github.com/VikingsDev/Dentaku/wiki/command.py---Inherits-Action)<br>
+  * [keyword.py](https://github.com/VikingsDev/Dentaku/wiki/keyword.py---Inherits-Action)<br>
+* [toggle-testing.py](https://github.com/VikingsDev/Dentaku/wiki/toggle-testing.py)
 
 ![](https://github.com/VikingsDev/Vikingsdev-art/blob/master/Bounties/bounties-logo.svg)

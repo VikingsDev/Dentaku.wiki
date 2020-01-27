@@ -37,12 +37,12 @@ Now we'll add `ligmaballs.py` in the folder `keywords`. Just create a new file i
 Inside `ligmaballs.py`, start with this template: <br>
 (Replace all occurrences of 'ligmaballs' with your chosen file name.)
 ```
-from action import Action
+from keywords.keyword import Keyword
 from fbchat import Message
 from fbchat import Mention
 
 
-class ligmaballs(Action):
+class ligmaballs(Keyword):
 
     def run(self):
         response_text = "@" + self.author.first_name + " more like ligma BALLS! HA!"

@@ -24,7 +24,7 @@ A dictionary that exists independently of each Action. It is mutable, which mean
 An object representing the VikingsDev Cloud Firestore.
 <br>Type: [google.cloud.firestore_v1.client.Client](https://googleapis.dev/python/firestore/latest/client.html)
 
-[Guide on how to use Cloud Firestore](https://firebase.google.com/docs/firestore/quickstart#add_data)
+[Guide on how to use Cloud Firestore](https://firebase.google.com/docs/firestore/quickstart#add_data) <br>
 **The equivalent of `db.collection(u'users')` is `self.gdb.collection(u'users')`**
 
 

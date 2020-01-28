@@ -17,6 +17,16 @@ The Dentaku user account. <br>
 ### self.author <br>
 The object of the person who sent this action. <br>
 <br>Type: [fbchat.User](https://fbchat.readthedocs.io/en/stable/api.html#fbchat.User)
+### self.database
+A dictionary that exists independently of each Action. It is mutable, which means you can change self.database within your Action and that change would be seen in every Action run after that.
+<br>Type: [dict](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)
+### self.gdb
+An object representing the VikingsDev Cloud Firestore.
+<br>Type: [google.cloud.firestore_v1.client.Client](https://googleapis.dev/python/firestore/latest/client.html)
+
+[Guide on how to use Cloud Firestore](https://firebase.google.com/docs/firestore/quickstart#add_data)
+**The equivalent of `db.collection(u'users')` is `self.gdb.collection(u'users')`**
+
 
 ### self.documentation <br>
 The documentation object. Contains the properties `"parameters"` and `"function"`. The parameters are to specify what the user should input after calling the action. The function is to describe what the action does.

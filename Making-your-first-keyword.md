@@ -14,8 +14,8 @@ Use your favourite text editor to open up `keywords.json`, and you might see som
 ```
 {
   "bruh": "bruh",
-  "candince":"cndce",
-  "sugma":"sugma_keyword_balls"
+  "candince": "cndce",
+  "sugma": "sugma_keyword_balls"
 }
 ```
 
@@ -59,9 +59,3 @@ class ligmaballs(Keyword):
             "parameters": "None",
             "function": "Undefined."
         }
-    
-
-These links might be helpful:
-
-[fbchat Examples](https://fbchat.readthedocs.io/en/stable/examples.html) <br>
-[fbchat Full Documentation](https://fbchat.readthedocs.io/en/stable/api.html)

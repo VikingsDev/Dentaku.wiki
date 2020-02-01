@@ -30,7 +30,7 @@ Now, we'll add `ligma` in like this:
 ```
 The left side of the colon is the keyword, and the right side is the python file that will be run by it. That is to say, when **"ligma"** is typed in chat, the file **ligmaballs.py** will be run.
 
-## Step 3 - Making the Python File
+### Step 3 - Making the Python File
 
 Now we'll add `ligmaballs.py` in the folder `keywords`. Just create a new file in that folder, or use `touch ligmaballs.py`
 

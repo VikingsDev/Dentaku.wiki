@@ -20,6 +20,9 @@ The object of the person who sent this action. <br>
 ### self.database
 A dictionary that exists independently of each Action. It is mutable, which means you can change self.database within your Action and that change would be seen in every Action run after that.
 <br>Type: [dict](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)
+### self.memory
+A dictionary that's specific to each user and Action. Allows you to make long term interactions. Example: `rps.py` in the `commands` module.
+<br>Type: [dict](https://docs.python.org/3/tutorial/datastructures.html#dictionaries)
 ### self.gdb
 An object representing the VikingsDev Cloud Firestore.
 <br>Type: [google.cloud.firestore_v1.client.Client](https://googleapis.dev/python/firestore/latest/client.html)
